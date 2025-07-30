@@ -1,4 +1,4 @@
-Desenvolvedor **Full-Stack** apaixonado por tecnologia, com foco em **Python**, **FastAPI**, **Vue.js** e **Nuxt.js**.
+Sou Breno Galdino, desenvolvedor **Full-Stack** apaixonado por tecnologia, com foco em **Python**, **FastAPI**, **Vue.js** e **Nuxt.js**.
 
 Sou movido por desafios, aprendizado contínuo e gosto de construir soluções escaláveis que gerem impacto real.
 
